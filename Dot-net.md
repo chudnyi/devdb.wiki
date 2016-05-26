@@ -111,44 +111,44 @@
 
 ## Graphic Resources
 
-[Die PNG. Die! How to use vector icons in your apps. — Medium](https://medium.com/@webalys/die-png-die-how-to-use-vector-icons-in-your-apps-d884c9c63e93#.gim2i2ipz)
-[trello/victor: Use SVGs as resources in Android](https://github.com/trello/victor)
-[telly/MrVector: [Deprecated] AKA VectorDrawableCompat: A 7+ backport of VectorDrawable](https://github.com/telly/MrVector)
+- [Die PNG. Die! How to use vector icons in your apps. — Medium](https://medium.com/@webalys/die-png-die-how-to-use-vector-icons-in-your-apps-d884c9c63e93#.gim2i2ipz)
+- [trello/victor: Use SVGs as resources in Android](https://github.com/trello/victor)
+- [telly/MrVector: [Deprecated] AKA VectorDrawableCompat: A 7+ backport of VectorDrawable](https://github.com/telly/MrVector)
 
 ## Performance
 
-[Cross-Platform Performance - Xamarin](https://developer.xamarin.com/guides/cross-platform/deployment,_testing,_and_metrics/memory_perf_best_practices/)
+- [Cross-Platform Performance - Xamarin](https://developer.xamarin.com/guides/cross-platform/deployment,_testing,_and_metrics/memory_perf_best_practices/)
 
 ## IDE
 
-[MonoDevelop | MonoDevelop](http://www.monodevelop.com/)
+- [MonoDevelop | MonoDevelop](http://www.monodevelop.com/)
 
 
 ## Books
 
-[Writing High-Performance .NET Code: Ben Watson: 9780990583431: Amazon.com: Books](http://www.amazon.com/Writing-High-Performance-NET-Code-Watson/dp/0990583430/ref=pd_bxgy_14_3?ie=UTF8&refRID=0JA7DEW21NZBF4WT62C1)
-[Concurrency in C# Cookbook: Stephen Cleary: 9781449367565: Amazon.com: Books](http://www.amazon.com/Concurrency-C-Cookbook-Stephen-Cleary/dp/1449367569/ref=pd_bxgy_14_2?ie=UTF8&refRID=0JA7DEW21NZBF4WT62C1)
-[Wiley: Professional Cross-Platform Mobile Development in C# - Scott Olson, John Hunter, Ben Horgen, et al](http://eu.wiley.com/WileyCDA/WileyTitle/productCd-1118157702.html)
+- [Writing High-Performance .NET Code: Ben Watson: 9780990583431: Amazon.com: Books](http://www.amazon.com/Writing-High-Performance-NET-Code-Watson/dp/0990583430/ref=pd_bxgy_14_3?ie=UTF8&refRID=0JA7DEW21NZBF4WT62C1)
+- [Concurrency in C# Cookbook: Stephen Cleary: 9781449367565: Amazon.com: Books](http://www.amazon.com/Concurrency-C-Cookbook-Stephen-Cleary/dp/1449367569/ref=pd_bxgy_14_2?ie=UTF8&refRID=0JA7DEW21NZBF4WT62C1)
+- [Wiley: Professional Cross-Platform Mobile Development in C# - Scott Olson, John Hunter, Ben Horgen, et al](http://eu.wiley.com/WileyCDA/WileyTitle/productCd-1118157702.html)
 
 ## Теория
 
 [[Вариантность в программировании]]
 
-[Functional C#: Immutability / Хабрахабр](https://habrahabr.ru/post/266873/)
-[Functional C#: Primitive obsession (одержимость примитивами) / Хабрахабр](https://habrahabr.ru/post/266937/)
+- [Functional C#: Immutability / Хабрахабр](https://habrahabr.ru/post/266873/)
+- [Functional C#: Primitive obsession (одержимость примитивами) / Хабрахабр](https://habrahabr.ru/post/266937/)
 
 ## Разное
 
-[Oren Novotny » Project.json all the things](https://oren.codes/2016/02/08/project-json-all-the-things/)
+- [Oren Novotny » Project.json all the things](https://oren.codes/2016/02/08/project-json-all-the-things/)
 
 ## iOS
 
-[futurice/ios-good-practices: Good ideas for iOS development, by Futurice developers.](https://github.com/futurice/ios-good-practices)
+- [futurice/ios-good-practices: Good ideas for iOS development, by Futurice developers.](https://github.com/futurice/ios-good-practices)
 
 ## Fody
 
-[Fody/Fody: Extensible tool for weaving .net assemblies](https://github.com/Fody/Fody)
-[Fody и его плагины / Хабрахабр](https://habrahabr.ru/post/220701/)
+- [Fody/Fody: Extensible tool for weaving .net assemblies](https://github.com/Fody/Fody)
+- [Fody и его плагины / Хабрахабр](https://habrahabr.ru/post/220701/)
 
 
 ## ILMerge
@@ -158,15 +158,15 @@
 
 ## IL Modification
 
-[Fody/JetBrainsAnnotations: Modifies an assembly so you can leverage JetBrains Annotations but don't need to deploy JetBrainsAnnotations.dll](https://github.com/Fody/JetBrainsAnnotations)
-[Fody/NullGuard: Adds null argument checks to an assembly](https://github.com/Fody/NullGuard)
-[Fody/Obsolete: Helps keep usages of ObsoleteAttribute consistent.](https://github.com/Fody/Obsolete)
-[Fody/PropertyChanged: Injects INotifyPropertyChanged code into properties at compile time](https://github.com/Fody/PropertyChanged)
-[Fody/PropertyChanging: Injects INotifyPropertyChanging code into properties at compile time.](https://github.com/Fody/PropertyChanging)
-[Fody/Resourcer: Simplifies reading embedded resources from an Assembly.](https://github.com/Fody/Resourcer)
-[Fody/Scalpel: Strips all testing code from an assembly](https://github.com/Fody/Scalpel)
+- [Fody/JetBrainsAnnotations: Modifies an assembly so you can leverage JetBrains Annotations but don't need to deploy JetBrainsAnnotations.dll](https://github.com/Fody/JetBrainsAnnotations)
+- [Fody/NullGuard: Adds null argument checks to an assembly](https://github.com/Fody/NullGuard)
+- [Fody/Obsolete: Helps keep usages of ObsoleteAttribute consistent.](https://github.com/Fody/Obsolete)
+- [Fody/PropertyChanged: Injects INotifyPropertyChanged code into properties at compile time](https://github.com/Fody/PropertyChanged)
+- [Fody/PropertyChanging: Injects INotifyPropertyChanging code into properties at compile time.](https://github.com/Fody/PropertyChanging)
+- [Fody/Resourcer: Simplifies reading embedded resources from an Assembly.](https://github.com/Fody/Resourcer)
+- [Fody/Scalpel: Strips all testing code from an assembly](https://github.com/Fody/Scalpel)
 
-[nessos/LinqOptimizer: An automatic query optimizer-compiler for Sequential and Parallel LINQ.](https://github.com/nessos/LinqOptimizer)
+- [nessos/LinqOptimizer: An automatic query optimizer-compiler for Sequential and Parallel LINQ.](https://github.com/nessos/LinqOptimizer)
 
-[demigor/kindofmagic: INotifyPropertyChanged MSBuild Task](https://github.com/demigor/kindofmagic)
-[Борьба с INotifyPropertyChanged или как я стал опенсорсником — 2 / Хабрахабр](https://habrahabr.ru/post/95211/)
+- [demigor/kindofmagic: INotifyPropertyChanged MSBuild Task](https://github.com/demigor/kindofmagic)
+- [Борьба с INotifyPropertyChanged или как я стал опенсорсником — 2 / Хабрахабр](https://habrahabr.ru/post/95211/)
