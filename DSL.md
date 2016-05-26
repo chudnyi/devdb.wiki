@@ -1,9 +1,10 @@
-# Part two ...
-
-empty page
-
-[Строим DSL на C# при помощи парсер-комбинаторов / Хабрахабр](https://habrahabr.ru/post/127642/)
-[Наследование грамматик в Sprache (или еще один настраиваемый калькулятор выражений для .NET) / Хабрахабр](https://habrahabr.ru/post/228037/)
-[sprache/Sprache: Tiny C# Monadic Parser Framework](https://github.com/sprache/Sprache)
-[Irony - .NET Language Implementation Kit. - Home](https://irony.codeplex.com/)
-[mjul/diesel: Diesel is a DSL toolkit for .NET code generation for DDD](https://github.com/mjul/diesel)
+- [MPS overview](https://www.jetbrains.com/mps/)
+- [ANTLR](http://www.antlr.org/)
+- [ayende/rhino-dsl: DSL Library for Boo](https://github.com/ayende/rhino-dsl)
+- [DSLs in Boo: Domain Specific Languages in .NET: Ayende Rahien: 9781933988603: Amazon.com: Books](http://www.amazon.com/DSLs-Boo-Domain-Specific-Languages/dp/1933988606)
+- [sprache/Sprache: Tiny C# Monadic Parser Framework](https://github.com/sprache/Sprache)
+- [Строим DSL на C# при помощи парсер-комбинаторов / Хабрахабр](https://habrahabr.ru/post/127642/)
+- [Наследование грамматик в Sprache (или еще один настраиваемый калькулятор выражений для .NET) / Хабрахабр](https://habrahabr.ru/post/228037/)
+- [sprache/Sprache: Tiny C# Monadic Parser Framework](https://github.com/sprache/Sprache)
+- [Irony - .NET Language Implementation Kit. - Home](https://irony.codeplex.com/)
+- [mjul/diesel: Diesel is a DSL toolkit for .NET code generation for DDD](https://github.com/mjul/diesel)
