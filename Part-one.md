@@ -1,4 +1,0 @@
-# Part one 
-
-text ...
-
