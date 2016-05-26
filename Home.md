@@ -7,3 +7,9 @@ Root page
 [[part two]]
 
 [[Draft iOS]]
+
+## Organize database
+
+### Search
+
+[linyows/github-wiki-search: Search wiki of the repository on Github](https://github.com/linyows/github-wiki-search)
