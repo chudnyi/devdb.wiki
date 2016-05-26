@@ -1,3 +1,0 @@
-# Part two ...
-
-empty page
