@@ -1,0 +1,4 @@
+- [Implementing an iOS Settings Bundle](https://developer.apple.com/library/ios/documentation/Cocoa/Conceptual/UserDefaults/Preferences/Preferences.html)
+- [NSUserDefaults Class Reference](https://developer.apple.com/library/mac/documentation/Cocoa/Reference/Foundation/Classes/NSUserDefaults_Class/)
+- [NSUserDefaults (хранение данных)](http://www.imaladec.com/story/nsuserdefaults)
+- [Добавление настроек приложения в Settings / Хабрахабр](https://habrahabr.ru/post/126245/)

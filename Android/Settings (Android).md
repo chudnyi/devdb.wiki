@@ -1,0 +1,1 @@
+- [Настройки | Android Developers](https://developer.android.com/guide/topics/ui/settings.html)
