@@ -1,0 +1,2 @@
+- [NuGet Gallery | Settings Plugin for Xamarin and Windows 2.1.0](https://www.nuget.org/packages/Xam.Plugins.Settings/)
+- [App and User Settings in Xamarin.Forms Apps - Marquee de Sells: Chris's insight outlet](http://sellsbrothers.com/13738)
