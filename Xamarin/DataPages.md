@@ -1,0 +1,1 @@
+- [Scaffolding Xamarin.Forms Pages with DataPages | Xamarin Blog](https://blog.xamarin.com/scaffolding-xamarin-forms-pages-with-datapages/)
