@@ -1,0 +1,3 @@
+- [Json.NET - Newtonsoft](http://www.newtonsoft.com/json) **(most popular)**
+- [facebook-csharp-sdk/simple-json: JSON library for .NET 2.0+/SL4+/WP7/WindowsStore with optional support for dynamic and DataContract](https://github.com/facebook-csharp-sdk/simple-json)
+-
