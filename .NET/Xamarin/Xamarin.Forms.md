@@ -3,14 +3,24 @@
 
 ## Xamarin.Forms 2
 
-
 - [Updating Existing Xamarin.Forms Apps - Xamarin](https://developer.xamarin.com/guides/cross-platform/macios/unified/updating-xamarin-forms-apps/)
 - [Xamarin.Forms 2.0.0 Released - Xamarin Forums](https://forums.xamarin.com/discussion/56040/xamarin-forms-2-0-0-released)
 
+## Links
+
+- [Xamarin.Forms Kickstarter 2.0](http://www.xforms-kickstarter.com/)
 
 ## ListView
 
 - [ListView Performance - Xamarin](https://developer.xamarin.com/guides/xamarin-forms/user-interface/listview/performance/#Improving_ListView_Performance)
+
+- [Xamarin.Forms ListView Custom ViewCell Recipe](https://www.syntaxismyui.com/xamarin-forms-listview-custom-viewcell-recipe/)
+- [Xamarin.Forms TableView Recipe - with Bacon](https://www.syntaxismyui.com/xamarin-forms-tableview-recipe-with-bacon/)
+- [Customize Xamarin.Forms ListView with ViewCell](http://www.trsneed.com/customize-xamarin-forms-listview-with-viewcell/)
+
+### ListView Performance
+
+- [ListView Performance - Xamarin](https://developer.xamarin.com/guides/xamarin-forms/user-interface/listview/performance/#RecycleElement)
 
 
 ~~~~
@@ -19,3 +29,15 @@
             <ListViewCachingStrategy>RecycleElement</ListViewCachingStrategy>
         </x:Arguments>
 ~~~~
+
+## Styles
+
+- [Styles - Xamarin](https://developer.xamarin.com/guides/xamarin-forms/user-interface/styles/)
+
+## Controls
+
+- [XLabs/Xamarin-Forms-Labs: Xamarin Forms Labs is a open source project that aims to provide a powerful and cross platform set of controls and helpers tailored to work with Xamarin Forms.](https://github.com/XLabs/Xamarin-Forms-Labs)
+
+## ImageSource
+
+- [Xamarin Forms: Storing and Retrieving Photos - Falafel Software Blog](http://blog.falafel.com/xamarin-forms-storing-and-retrieving-photos/)

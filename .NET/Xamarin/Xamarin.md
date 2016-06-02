@@ -17,3 +17,12 @@
 ## Examples
 
 - [xamarinhq/app-evolve: Xamarin Evolve 2016 Mobile App](https://github.com/xamarinhq/app-evolve)
+
+## Reactive UI
+
+[ReactiveUI: Home](http://reactiveui.net/)
+
+## Android
+
+- [Learning Xamarin #2: Using the Genymotion Emulator - Falafel Software Blog](http://blog.falafel.com/learning-xamarin-2-using-the-genymotion-emulator/)
+- 
