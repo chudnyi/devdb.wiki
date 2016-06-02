@@ -11,8 +11,10 @@
 
 ## Learning - Обучающие материалы
 
+- [Xamarin Evolve 2016](https://evolve.xamarin.com/)
 - [Xamarin torrents](http://rutracker.org/forum/tracker.php?nm=Xamarin)
 - [[Pluralsight.com / Gill Cleeren] Building Your First Xamarin.Android App from Start to Store [2016, ENG] :: RuTracker.org](http://rutracker.org/forum/viewtopic.php?t=5185159)
+
 
 ## Examples
 
@@ -25,4 +27,3 @@
 ## Android
 
 - [Learning Xamarin #2: Using the Genymotion Emulator - Falafel Software Blog](http://blog.falafel.com/learning-xamarin-2-using-the-genymotion-emulator/)
-- 
