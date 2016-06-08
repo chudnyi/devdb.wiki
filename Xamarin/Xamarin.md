@@ -40,3 +40,11 @@
 
 - [Models and Service Layer (Day 6) - Xamarin HelpXamarin Help](https://xamarinhelp.com/models-and-service-layer-day-6/)
 - [14 Days To Building An Enterprise Quality Xamarin Forms App - Xamarin HelpXamarin Help](https://xamarinhelp.com/14-days-to-building-an-enterprise-quality-xamarin-forms-app/)
+
+## Layout
+
+- [Demystifying Xamarin Forms AbsoluteLayout and RelativeLayout positioning. | Adventures in Xamarin Forms](https://adventuresinxamarinforms.com/2015/05/05/demystifying-xamarin-forms-absolutelayout-and-relativelayout-positioning/)
+
+## Images
+
+- [Xamarin.Forms Circle Image for iOS - CodeProject](http://www.codeproject.com/Tips/832752/Xamarin-Forms-Circle-Image-for-iOS)

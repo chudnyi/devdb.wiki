@@ -1,0 +1,2 @@
+- [Open Source Aspect-Oriented Frameworks in C#](http://csharp-source.net/open-source/aspect-oriented-frameworks)
+- [PostSharp – the #1 pattern-aware extension to C# and VB](https://www.postsharp.net/)
