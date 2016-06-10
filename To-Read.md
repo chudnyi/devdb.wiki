@@ -1,0 +1,2 @@
+- [Building Cross Platform Applications - Xamarin](https://developer.xamarin.com/guides/cross-platform/application_fundamentals/building_cross_platform_applications/?mkt_tok=eyJpIjoiWXpRMFpEVTVNek5sTURJNCIsInQiOiJJT05kRUduNlhadlJLelF3ODcrRnhJQ0Z5VFEzK3R2aFNmVytERkt4a0JtVnZ5allpYnZMSXpzcGZrV1FTU2J0RlFDYnMrbjVvazhPRVlQVnpKYTlJU1hFUEF2djlPWlwvd0tlVHRSNTN2NGM9In0%3D)
+- [Avoid shooting yourself in the foot with Tasks and Async](http://www.filipekberg.se/2012/09/20/avoid-shooting-yourself-in-the-foot-with-tasks-and-async/)

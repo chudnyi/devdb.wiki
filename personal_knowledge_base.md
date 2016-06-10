@@ -5,3 +5,4 @@
 ## Tools
 
 - [GitBook · Writing made easy](https://www.gitbook.com/)
+- [GitbookIO/gitbook: Modern book format and toolchain using Git and Markdown](https://github.com/GitbookIO/gitbook)
