@@ -1,0 +1,1 @@
+- [Cross Platform Animations Using Xamarin Forms | RedBit Development](http://www.redbitdev.com/cross-platform-animations-using-xamarin-forms/)
