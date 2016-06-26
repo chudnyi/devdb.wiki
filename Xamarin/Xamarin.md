@@ -15,6 +15,7 @@
 ## Tools
 
 - [Gorilla Player, instant preview for Xamarin Forms](http://gorillaplayer.com/)
+- [Gorilla Player: Finally a proper design tool for Xamarin.Forms - Bravent](http://www.bravent.net/gorilla-player-finally-proper-design-tool-for-xamarin-forms/?lang=en)
 - [JakeWharton/scalpel: A surgical debugging tool to uncover the layers under your app.](https://github.com/JakeWharton/scalpel)
 
 - [reyalpsirc/LiveXaml: The idea of this project is to allow you to easily make designs in XAML on Xamarin.Forms by editing your XAML’s directly on your preferred IDE (Xamarin Studio for example) and immediately preview those changes on simulators and/or devices, without needing to build your Xamarin.Foms project all over again!](https://github.com/reyalpsirc/LiveXaml)

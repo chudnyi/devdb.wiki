@@ -1,2 +1,3 @@
 - [Cross-Platform Data Access - Xamarin](https://developer.xamarin.com/guides/cross-platform/application_fundamentals/data/)
 - [Simplifying Persistence with a Document Database | Xamarin Blog](https://blog.xamarin.com/simplifying-persistence-with-a-document-database/)
+- [Xamarin.Plugins/Settings at master · jamesmontemagno/Xamarin.Plugins](https://github.com/jamesmontemagno/Xamarin.Plugins/tree/master/Settings)
