@@ -48,3 +48,11 @@
 ## Images
 
 - [Xamarin.Forms Circle Image for iOS - CodeProject](http://www.codeproject.com/Tips/832752/Xamarin-Forms-Circle-Image-for-iOS)
+
+## Graphics
+
+- [praeclarum/CrossGraphics: Cross-platform Graphics Library for .NET](https://github.com/praeclarum/CrossGraphics)
+- [Top 20 NuGet packages for Graphics - NuGet Must Haves](http://nugetmusthaves.com/Tag/Graphics)
+- [Cross-Platform 2D Graphics with SkiaSharp | Xamarin Blog](https://blog.xamarin.com/cross-platform-2d-graphics-with-skiasharp/)
+- [SVGKit/SVGKit: Display and interact with SVG Images on iOS / OS X, using native rendering (CoreAnimation)](https://github.com/SVGKit/SVGKit)
+
