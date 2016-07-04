@@ -41,3 +41,7 @@
 ## ImageSource
 
 - [Xamarin Forms: Storing and Retrieving Photos - Falafel Software Blog](http://blog.falafel.com/xamarin-forms-storing-and-retrieving-photos/)
+
+## Layout
+
+- [LayoutTo doesn't do what you think it does - Xamarin.Forms Complete](http://xfcomplete.net/xamarin.forms/2016/01/14/layoutto-doesnt-do-what-you-think-it-does/)
