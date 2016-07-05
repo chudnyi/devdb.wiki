@@ -33,7 +33,7 @@
 
 ## Command–query separation
 
-- [principle](https://en.wikipedia.org/wiki/Command%E2%80%93query_separation)
+- [Command–query separation - Wikipedia, the free encyclopedia](https://en.wikipedia.org/wiki/Command%E2%80%93query_separation)
 
 
 ## Other
