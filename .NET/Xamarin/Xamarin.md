@@ -90,3 +90,7 @@
 - [Cross-Platform 2D Graphics with SkiaSharp | Xamarin Blog](https://blog.xamarin.com/cross-platform-2d-graphics-with-skiasharp/)
 - [SVGKit/SVGKit: Display and interact with SVG Images on iOS / OS X, using native rendering (CoreAnimation)](https://github.com/SVGKit/SVGKit)
 
+
+## Links
+
+- [Повышаем эффективность работы в Xamarin.Forms / Блог компании Microsoft / Хабрахабр](https://habrahabr.ru/company/microsoft/blog/304678/)

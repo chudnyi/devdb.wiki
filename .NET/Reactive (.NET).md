@@ -24,6 +24,8 @@
 - [Rx (Reactive Extensions) - Home](https://rx.codeplex.com/)
 - [Reactive Extensions](https://msdn.microsoft.com/en-us/data/gg577609.aspx)
 
+- [Reactive Extensions (Rx) - Part 1 - Replacing C# Events - Muhammad Rehan Saeed](http://rehansaeed.com/reactive-extensions-part1-replacing-events/)
+
 
 ## TPL
 
