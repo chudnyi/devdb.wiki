@@ -23,8 +23,8 @@
 - [DevCamp 2010 Keynote - Rx: Curing your asynchronous programming blues | codefest | Channel 9](https://channel9.msdn.com/Blogs/codefest/DC2010T0100-Keynote-Rx-curing-your-asynchronous-programming-blues)
 - [Rx (Reactive Extensions) - Home](https://rx.codeplex.com/)
 - [Reactive Extensions](https://msdn.microsoft.com/en-us/data/gg577609.aspx)
-
 - [Reactive Extensions (Rx) - Part 1 - Replacing C# Events - Muhammad Rehan Saeed](http://rehansaeed.com/reactive-extensions-part1-replacing-events/)
+- [101 Rx Samples - a work in progress - Reactive Framework (Rx) Wiki](http://rxwiki.wikidot.com/101samples#toc17)
 
 
 ## TPL
